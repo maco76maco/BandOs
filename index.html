@@ -1,4 +1,4 @@
-<!doctype html><html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d1016"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./icon-192.png"><title>BandOS 5.9.7.2.4.38 DEV</title><style>
+<!doctype html><html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d1016"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./icon-192.png"><title>BandOS 5.9.7.2.4.39 DEV</title><style>
 :root{font-family:system-ui,-apple-system,Arial,sans-serif;color:#f4f6fa;background:#0d1016}*{box-sizing:border-box}body{margin:0;min-height:100dvh;text-transform:uppercase}button,input{font:inherit}button{border:0;border-radius:12px;background:#303948;color:#fff;padding:13px 15px;font-weight:800;cursor:pointer;min-height:46px}button:active{filter:brightness(1.3)}button:disabled{opacity:.35}.primary{background:#2fc47c;color:#06180f}.danger{background:#70343d}.ghost{background:#202734}.wrap{max-width:860px;margin:auto;padding:16px}.header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}.header h1{font-size:1.35rem;margin:0}.tabs,.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tabs button.active{background:#2fc47c;color:#08170f}.card{background:#1a202a;border:1px solid #36404e;border-radius:15px;padding:14px;margin:10px 0}.muted{color:#aebaca}.small{font-size:.83rem}.line{display:flex;align-items:center;gap:8px}.line>*{min-width:0}.between{justify-content:space-between}.grow{flex:1}.field{width:100%;background:#10151e;border:1px solid #4a5666;color:white;border-radius:10px;padding:13px;min-height:48px;text-transform:uppercase}.field:focus{outline:2px solid #2fc47c}.library-entry{grid-template-columns:34px minmax(0,1fr) 91px auto!important}.library-number{font-weight:900;color:#7fe3b0;text-align:left}.entry{display:grid;grid-template-columns:minmax(0,1fr) 91px auto;gap:7px;align-items:center;margin:8px 0}.entry .field{padding:10px}.entry button{padding:10px;min-width:42px}.time{text-align:center;font-variant-numeric:tabular-nums}.tag{display:inline-block;border:1px solid #556273;border-radius:8px;padding:4px 7px;color:#c4d0df;font-size:.72rem}.title{font-weight:800;font-size:1.12rem;overflow-wrap:anywhere}.empty{padding:20px;text-align:center;color:#b7c1d0}.list-actions{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.list-actions button{min-width:40px}.hidden{display:none!important}.summary{font-weight:900;font-size:1.5rem;color:#71e7aa;font-variant-numeric:tabular-nums}.pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #35404c}.pick:last-child{border:0}.hint{line-height:1.5}.stage{height:100dvh;min-height:420px;padding:12px;display:none;flex-direction:column;gap:9px;overflow:hidden}.stage.on{display:flex}.stage-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:0 0 auto}.stage-top button{font-size:.82rem;padding:9px;min-height:38px}.stage-top .meta{text-align:right;font-size:.76rem;color:#c0cbd9;font-variant-numeric:tabular-nums}.stage-content{display:flex;flex-direction:column;flex:1;min-height:0}.stage-main{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:5px}.stage-name{font-size:clamp(2.8rem,12vw,8rem);font-weight:950;line-height:1.02;letter-spacing:-.035em;overflow-wrap:anywhere;width:100%;max-height:36%;overflow:auto}.stage-time{font-size:clamp(5rem,24vw,15rem);font-weight:950;line-height:1;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap}.stage-time.over{color:#ff7b82}.stage-sub{color:#aebaca;font-size:.82rem}.stage-footer{flex:0 0 auto;display:flex;flex-direction:column;gap:8px}.stage-total{text-align:center;font-size:clamp(1.15rem,5vw,2rem);font-weight:900;color:#76e7ac;font-variant-numeric:tabular-nums}.queue{display:flex;gap:7px;overflow-x:auto;scrollbar-width:thin;padding:3px 0 6px}.queue-item{flex:0 0 auto;max-width:180px;min-width:105px;padding:9px 12px;background:#242c38;border-radius:10px;font-size:.75rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.queue-item.current{background:#2fc47c;color:#091a10;font-weight:900}.next-button{width:100%;min-height:76px;font-size:clamp(1.3rem,5vw,2rem)}.progress{height:5px;background:#333d49;border-radius:5px;overflow:hidden}.progress div{height:100%;background:#2fc47c;transition:width .2s}#editorTitle{margin:5px 0}#songPicker{max-height:42dvh;overflow:auto}#stageEvent{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60vw}
 @media(orientation:landscape){.stage{padding:7px 12px;gap:5px;min-height:0}.stage-top{height:32px}.stage-top button{min-height:30px;padding:5px 9px}.stage-content{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,29%);gap:12px}.stage-main{min-width:0}.stage-name{font-size:clamp(2rem,6.5vw,6rem);max-height:35%}.stage-time{font-size:clamp(3.5rem,13vw,11rem)}.stage-footer{justify-content:center;min-height:0}.stage-total{font-size:clamp(1rem,2.8vw,1.8rem)}.queue{flex-direction:column;overflow-y:auto;overflow-x:hidden;min-height:0;flex:1}.queue-item{max-width:none;min-width:0;padding:6px 8px;font-size:.7rem}.next-button{min-height:58px;font-size:1.3rem}.stage-sub{font-size:.68rem}}
 @media(max-height:390px) and (orientation:landscape){.stage-name{font-size:clamp(1.7rem,5vw,3.8rem)}.stage-time{font-size:clamp(3.2rem,11vw,6.5rem)}.stage-footer{gap:3px}.next-button{min-height:46px}.stage-top{height:26px}}
@@ -714,6 +714,20 @@ dialog.graph5972dialog.finding437 .graph59722workspace>.graph5972detail.route438
 .route438 .gap438 select{max-width:100%;min-width:0}
 @media(max-width:900px){dialog.graph5972dialog.finding437 .graph59722workspace>.graph5972detail.route438{max-height:42dvh!important;height:42dvh!important}.graph5972dialog.finding437 .graph59722workspace>.canvasWrap48{height:58%!important}}
 .graph5972dialog.finding437 .finder437 .fields437 input{font-size:14px!important;padding:7px!important}
+dialog.panel439{width:min(94vw,540px);max-height:88dvh;overflow:auto;padding:18px;text-transform:none;font-size:15px;line-height:1.4;color:#edf6f5;background:#131e20;border:1px solid #354848;border-radius:16px}
+dialog.panel439[open],.panel439 .row439,.panel439 label{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.panel439 .row439{background:#1b292c;padding:12px;border-radius:10px;overflow-wrap:anywhere}
+.panel439 .warn439{border-left:3px solid #ffbd69}
+.panel439 .pair439{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.panel439 label{gap:4px;font-size:13px;color:#b9cecc;text-transform:none}
+.panel439 .field{min-width:0;width:100%;padding:7px;font-size:15px;text-transform:none;border-radius:7px;background:#10181b}
+.panel439 summary{cursor:pointer;color:#76e3bd;font-weight:600}
+.panel439 .result439{font-size:18px}
+.panel439 [hidden]{display:none!important}
+.panel439 .save439{position:sticky;bottom:0}
+.panel439 label:has(input[type=checkbox]){display:flex;align-items:center;gap:8px}
+.panel439 .danger{justify-self:start}
+@media(max-width:480px){.panel439 .pair439{grid-template-columns:minmax(0,1fr)}}
 </style></head><body><div class="wrap" id="app"><div class="header"><h1>🎸 BandOS DEV</h1><span class="tag">V5.9.7.2.4.19 DEV • PWA • OFFLINE</span></div><nav class="tabs"><button id="tabHome">⌂ MENU</button><button id="tabLibrary" class="active">REPERTOÁR</button><button id="tabShows">SETLISTY</button><button id="tabHistory">HISTÓRIA</button></nav><details class="backup-menu" id="backupMenu"><summary>☁ ZÁLOHA <span class="backup-chevron">▾</span></summary><div class="card backup-panel"><strong>💾 ZÁLOHA A OBNOVA</strong><p class="muted small">ZÁLOHA VŠETKÝCH KAPIEL. STARŠIA ZÁLOHA SA IMPORTUJE DO AKTÍVNEJ KAPELY.</p><div class="actions"><button class="primary" id="exportBackup">↓ EXPORT ZÁLOHY</button><button id="importBackup">↑ IMPORT ZÁLOHY</button><input type="file" id="backupFile" accept=".json,application/json" hidden></div><p class="muted small" id="backupStatus" role="status"></p><p class="muted small">PRE ZÁLOHU NA GOOGLE DISK: EXPORTUJ SÚBOR A ULOŽ HO NA DISK CEZ ZDIEĽANIE ALEBO APLIKÁCIU GOOGLE DISK. AUTOMATICKÁ SYNCHRONIZÁCIA ZATIAĽ NIE JE K DISPOZÍCII.</p></div></details><section id="menuView" class="hidden"><h2>Menu</h2><div id="menuRows"></div></section><section id="stageModuleView" class="hidden"><h2>Stage</h2><div id="stageModuleRows"></div></section><section id="profileView" class="hidden"><h2>Zákulisie</h2><div id="profileRows"></div></section><section id="extraView" class="hidden"><h2 id="extraTitle"></h2><div id="extraRows"></div></section><section id="backupView" class="hidden"></section><section id="homeView" class="hidden"><p class="muted">Your band. One system.</p><div class="home-grid" id="homeGrid"></div></section><section id="bandView" class="hidden"><h2>MOJA KAPELA</h2><div id="bandRows"></div><button class="primary" id="addRole">+ PRIDAŤ POZÍCIU</button></section><section id="gigsView" class="hidden"><h2>KONCERTY</h2><div id="gigRows"></div><button class="primary" id="addGig">+ NOVÝ KONCERT</button></section><section id="songDetailView" class="hidden"><button id="songDetailBack">← REPERTOÁR</button><h2 id="songDetailTitle"></h2><div id="songDetailFields" class="card"></div></section><section id="libraryView"><p class="muted small hint">SKLADBU PRIDAJ LEN RAZ. POTOM JU MÔŽEŠ POUŽIŤ V ĽUBOVOĽNOM POČTE KONCERTOV.</p><div id="libraryRows"></div><div class="actions"><button class="primary" id="newSong">+ NOVÁ SKLADBA</button></div></section><section id="showsView" class="hidden"><div class="actions"><button class="primary" id="newShow">+ VYTVORIŤ PLAYLIST NA KONCERT</button></div><div id="showRows"></div></section><section id="historyView" class="hidden"><h2>HISTÓRIA KONCERTOV</h2><div id="historyRows"></div></section><section id="previewView" class="hidden"><div class="line between"><button id="previewBack">← KONCERTY</button><span class="tag">NÁHĽAD SETLISTU</span></div><h2 id="previewTitle"></h2><p id="previewPlace" class="muted"></p><div class="card"><div class="line between"><strong>PORADIE SKLADIEB</strong><span id="previewTotal" class="summary"></span></div><div id="previewRows"></div></div><div class="card"><label for="deadlineInput">PEVNÝ KONIEC (VOLITEĽNÝ)</label><input type="time" class="field" id="deadlineInput"><p class="muted small">ČAS KONCA V DEŇ ŠTARTU; SKORŠÍ ČAS NEŽ OTVORENIE LIVE SA POVAŽUJE ZA NASLEDUJÚCI DEŇ.</p></div><button id="previewPrint" style="width:100%;margin-bottom:9px">🖨 EXPORT PRE KAPELU / TLAČ</button><button class="primary" id="previewStart" style="width:100%;min-height:65px">▶ SPUSTIŤ KONCERT</button></section><section id="editorView" class="hidden"><div class="line between"><button id="editorBack">← KONCERTY</button><span class="tag">EDITOR SETLISTU</span></div><h2 id="editorTitle">KONCERT</h2><div class="card"><label class="small muted" for="showName">NÁZOV AKCIE</label><input class="field" id="showName" placeholder="NAPR. ROCK FEST"><label class="small muted" for="showPlace" style="display:block;margin-top:10px">LOKALITA</label><input class="field" id="showPlace" placeholder="NAPR. KOŠICE"></div><div class="card"><div class="line between"><strong>PORADIE V SETLISTE</strong><span id="editorTotal" class="summary">0:00</span></div><div id="setRows"></div><div class="actions"><button id="openPicker">+ VYBRAŤ SKLADBY</button><button id="addBreak">+ PRESTÁVKA</button></div></div><div class="actions"><button id="startShow" class="primary">▶ SPUSTIŤ KONCERT</button><button id="duplicateShow">DUPLIKOVAŤ SETLIST</button><button id="editorPrint">🖨 EXPORT PRE KAPELU</button></div><p class="muted small hint">ČASY SKLADIEB SA PREBERAJÚ Z KNIŽNICE. V SETLISTE ICH MÔŽEŠ UPRAVIŤ BEZ ZMENY KNIŽNICE. PORADIE MENÍŠ POTIAHNUTÍM ZA ☰ ALEBO TLAČIDLAMI ↑ ↓. ENCORE OZNAČÍ BONUSOVÚ SKLADBU.</p></section><section id="pickerView" class="hidden"><button id="pickerBack">← SPÄŤ DO SETLISTU</button><h2>VYBRAŤ SKLADBY</h2><input id="pickerSearch" class="field" placeholder="HĽADAŤ SKLADBU"><div class="card" id="songPicker"></div><div class="actions"><button class="primary" id="pickerDone">HOTOVO ✓</button></div></section><section id="printView" class="hidden"><div class="line between print-controls"><button id="printBack">← SPÄŤ</button><span class="tag">EXPORT PRE KAPELU</span></div><h2 class="print-controls">TLAČ SETLISTU</h2><div class="card print-controls"><p class="muted small">VYBER FORMÁT. TLAČ POUŽIJE AKTUÁLNY SETLIST, BEZ PREPISOVANIA DO EXCELU.</p><div class="actions"><button id="printSmall" class="primary">4× A6 NA A4</button><button id="printLarge">1× VEĽKÁ A4</button></div><label class="line" style="margin:12px 0"><input type="checkbox" id="printTimes" checked style="width:20px;height:20px"> ZOBRAZIŤ ČASY SKLADIEB</label><p class="muted small">CELÝ SETLIST SA AUTOMATICKY PRISPÔSOBÍ FORMÁTU A4 ALEBO 4× A6. PAPIER A4, MIERKA 100 %, BEZ HLAVIČIEK A PÄTIČIEK.</p><button class="primary" id="printNow">🖨 TLAČIŤ / ULOŽIŤ PDF</button></div><div id="printPaper" class="print-paper"></div></section></div><section class="stage" id="stage"><div class="stage-top"><button id="exitStage" class="ghost">✕ UKONČIŤ</button><div id="wallGroup"><span id="wallClock">--:--</span><span class="time-secondary" id="forecastTime"></span></div><span id="stageEvent" class="small muted"></span><div id="realGroup"><span class="meta" id="realTime">REÁLNE 0:00</span><span class="time-secondary" id="limitTime"></span></div><span id="wakeStatus" class="wake-status" role="status">SCREENSAVER: …</span></div><div class="stage-content"><div class="stage-main" id="stageTap" role="button" tabindex="0" aria-label="SPUSTIŤ ALEBO POZASTAVIŤ ČASOVAČ"><div class="stage-sub" id="tapHint">KLEPNI NA NÁZOV ALEBO ČAS PRE ŠTART</div><div id="liveNote"></div><div class="stage-name" id="currentName"><span id="currentNameText"></span></div><div class="pause-overlay"><span class="pause-symbol">Ⅱ</span><span class="pause-label">AKTUÁLNA PAUZA</span><span id="pauseTime"></span></div><div class="live-clock-row"><div class="live-metric" id="liveTuning"></div><div class="stage-time" id="currentTimer">0:00</div><div class="live-metric" id="liveBpm"></div></div><div class="stage-sub" id="stagePosition"></div><div class="live-portrait-metrics" id="livePortraitMetrics"></div></div><div class="stage-footer"><div class="stage-total">SETLIST ZOSTÁVA <span id="stageRemaining">0:00</span></div><div id="deadlineStatus"></div><div class="progress"><div id="stageBar"></div></div><div class="queue" id="stageQueue"></div><button class="primary next-button" id="nextStage">ĎALŠIA →</button></div></div></section><script>
 (()=>{'use strict';const KEY='bandos_dev_v1',OLD='bandos_dev_legacy';const $=id=>document.getElementById(id);const uid=()=>String(Date.now())+Math.random().toString(36).slice(2,9);const upper=s=>String(s||'').toLocaleUpperCase('sk-SK');const fmt=s=>{let negative=s<0;s=Math.floor(Math.abs(s));return(negative?'-':'')+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};const fieldTime=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');const parseTime=s=>{const digits=String(s).replace(/\D/g,'');if(digits.length!==4)return null;const mm=+digits.slice(0,2),ss=+digits.slice(2);return ss<60?mm*60+ss:null};const safeSeconds=s=>Math.max(0,Math.floor(Number(s)||0));let db={songs:[],shows:[]},activeShow=null,view='library',run=null,ticker=null;
 try{const raw=JSON.parse(localStorage.getItem(KEY));if(raw&&Array.isArray(raw.songs)&&Array.isArray(raw.shows))db=raw;else{const old=JSON.parse(localStorage.getItem(OLD));if(old&&Array.isArray(old.items)&&old.items.length){let songItems=[],showItems=[];old.items.forEach(it=>{const name=upper(it.name),sec=safeSeconds(it.sec);if(name.includes('PRESTÁVKA'))showItems.push({id:uid(),kind:'break',name:name||'PRESTÁVKA',sec});else{let id=uid();songItems.push({id,name,sec});showItems.push({id:uid(),kind:'song',songId:id,name,sec})}});db.songs=songItems;db.shows=[{id:uid(),name:'IMPORTOVANÝ SETLIST',place:'',items:showItems}]}}}catch(e){}const MULTI=KEY+'_multi';let store;function migrateGear(d){
@@ -1649,6 +1663,29 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
    let f=el('select','field');for(let [id,t] of options)kitOption5933(f,id,t);
    f.value=options.some(x=>x[0]===value)?value:options[0]?.[0]||'';return f
   }
+  function expand439(n){
+ return canGrow413(n)&&!n.board427&&(patch410(n)||splitter410(n)||isMix243(n))&&(!n.routing59724||n.routing59724.auto410)
+}
+function live439(n,o,seen=new Set()){
+ if(!n||!o)return false;
+ let key=JSON.stringify([n.id,o]);if(seen.has(key))return false;seen.add(key);
+ if(!n.board427&&!patch410(n)&&!splitter410(n))return true;
+ if(inner427?.external434?.some(x=>x.id===n.id&&x.dir==='inputs'&&through429(n,x.port,o)))return true;
+ if(n.board427){
+  let board=n.board427,pin=board.exposed427?.find(p=>p.dir==='outputs'&&p.name===o);
+  let internal=(id,out)=>{
+   let node=board.nodes5972.find(x=>x.id===id),key=JSON.stringify([n.id,id,out]);
+   if(!node||seen.has(key))return false;seen.add(key);
+   if(!splitter410(node)&&!patch410(node))return true;
+   let def=board.ioProfiles419?.[node.gearId]||node.ports;
+   if(!def)return false;
+   let pairs=node.routing59724?.pairs||def.routingDefault?.pairs;
+   return board.edges5972.some(e=>e.b===id&&!e.detached414&&e.input&&(pairs?.length?pairs.some(([i,v])=>i===e.input&&v===out):def.inputs.indexOf(e.input)===Math.floor(def.outputs.indexOf(out)/(node.splitRatio413||(splitter410(node)?2:1))))&&internal(e.a,e.output))
+  };
+  if(pin&&internal(pin.id,pin.port))return true
+ }
+ return edges.some(e=>e.b===n.id&&!e.detached414&&e.input&&through429(n,e.input,o)&&(virtual426(e)||live439(nodes.find(x=>x.id===e.a),e.output,seen)))
+}
   function plan428(a,b,mode,start,end,limit,outs=portDef(a).outputs,ins=portDef(b).inputs){
    let pairs=routing24(a).pairs;
    let rows=[],index=outs.indexOf(start),to=ins.indexOf(end);
@@ -1660,9 +1697,19 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
      let bank=outs.filter(o=>pairs.some(x=>x[0]===i&&x[1]===o));
      let used=edges.find(e=>e.a===a.id&&e.b===b.id&&bank.includes(e.output)&&e.input);
      let o=used?.output||bank.find(v=>outs.indexOf(v)>=index&&!edges.some(e=>e.a===a.id&&e.output===v))||bank[0];
-     rows.push({i,o,t:ins[to++]||''})
+     if(used||edges.some(e=>e.a===a.id&&e.output===o))continue;
+     rows.push({i,o,t:''})
     }
-   }else for(let j=index;j<outs.length;j+=mode==='even'?2:1)rows.push({i:pairs.find(x=>x[1]===outs[j])?.[0],o:outs[j],t:ins[to++]||''});
+   }else for(let j=index;j<outs.length;j+=mode==='even'?2:1)rows.push({i:pairs.find(x=>x[1]===outs[j])?.[0],o:outs[j],t:''});
+   if(mode==='matrix'||mode==='direct'){
+    rows=rows.filter(v=>!edges.some(e=>e.a===a.id&&e.output===v.o));
+    for(let v of rows)v.live=live439(a,v.o);
+    rows.sort((u,v)=>Number(v.live)-Number(u.live))
+   }
+   for(let v of rows){
+    while(to<ins.length&&edges.some(e=>e.b===b.id&&e.input===ins[to]))to++;
+    v.t=ins[to++]||''
+   }
    return rows.slice(0,limit)
   }
   function conflict428(a,b,o,t,ins=portDef(b).inputs){
@@ -1680,9 +1727,9 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
     os.add(o);ts.add(t)
    }
    if(!inDevice)snapshot();
-   if(foh430(b)){
+   if(foh430(b)||expand439(b)){
     let needed=Math.max(...rows.map(x=>ins.indexOf(x.t)))+1;
-    while(portDef(b).inputs.length<needed)if(!appendPort413(b,'inputs'))break
+    while(portDef(b).inputs.length<needed)if(!(foh430(b)?appendPort413(b,'inputs'):grow410(b)))return false
    }
    for(let {o,t} of rows){
     let existing=edges.find(e=>e.a===a.id&&e.b===b.id&&!virtual426(e)&&!e.detached414&&!e.input424&&!e.output424&&(!e.output||e.output===o)&&(!e.input||e.input===t));
@@ -1727,26 +1774,27 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
     if(!wire428(a,b,next,!!after,previewInputs)){alert('Skontroluj označené porty. Každý konektor môžeš použiť iba raz.');return}
     p.close();feedback='Pripojené káble · '+next.length;connecting=false;multi45.clear();if(after)after();else draw()
    },'primary');
-   p.classList.add('patch430');p.append(label('Kam pripojiť',dst),el('p','small muted','Vyber zariadenia a skontroluj páry portov. Káble môžeš pripraviť aj bez zdroja. Obsadené porty sa neprepíšu.'),controls,status,list,apply);
+   p.classList.add('patch430','panel439');p.append(label('Kam pripojiť',dst),el('p','small muted','Vyber zariadenia a skontroluj páry portov. Káble môžeš pripraviť aj bez zdroja. Obsadené porty sa neprepíšu.'),controls,status,list,apply);
    function setup(){
     b=peers.find(x=>x.id===dst.value);controls.replaceChildren();
     let src=groups429(a,'outputs'),dest=groups429(b,'inputs');
     let picker=(arr,id,kind)=>select428(arr.map(g=>[g.id,g.name+' ('+kind+' × '+g.ports.length+')']),id);
     let from=picker(src,src.find(g=>start?g.ports.some(p=>p.v===start):foh430(b)&&g.split)?.id,'OUT'),to=picker(dest,dest.find(g=>g.split&&!isMix243(a))?.id,'IN');
-    let columns=el('div','columns430');controls.append(columns);
+    let columns=el('div','columns430');if(src.length>1||dest.length>1)controls.append(columns);
     columns.append(label('Odkiaľ · výstupy',from),label('Kam · vstupy',to));
     from.disabled=src.length===1;to.disabled=dest.length===1;
     let area=el('div');controls.append(area);
     function choose(){
     area.replaceChildren();
     let group=src.find(g=>g.id===from.value),os=group.ports.map(p=>p.v),ts=dest.find(g=>g.id===to.value).ports.map(p=>p.v);
-    if(foh430(b)){
-     let required=Math.min(256,Math.max(os.length+ts.length,8,ts.length)),k=1;
+    if(foh430(b)||expand439(b)&&(batch439()||ts.every(t=>edges.some(e=>e.b===b.id&&e.input===t)))){
+     function capacity(){return splitter410(b)?Math.min(128,Math.floor(256/(b.splitRatio413||2))):128}
+     let required=foh430(b)?Math.min(256,Math.max(os.length+ts.length,8,ts.length)):Math.min(capacity(),Math.max(ts.length,edges.filter(e=>e.b===b.id).length+(batch439()?(group.split?portDef(group.device).inputs.length:os.length):1))),k=1;
      ts=[...portDef(b).inputs];while(ts.length<required){let t='IN '+k++;if(!ts.includes(t))ts.push(t)}
     }
     previewInputs=ts;
     let options=(n,dir)=>(dir==='outputs'?os:ts).map(v=>[v,[port426(n,dir,v),connector(n,dir,v)].filter(Boolean).join(' · ')]);
-    let targetGroup=dest.find(g=>g.id===to.value),batch=!start&&(group.split||patch410(group.device))&&(foh430(b)||patch410(targetGroup.device)||isMix243(targetGroup.device)||targetGroup.split);
+    let targetGroup=dest.find(g=>g.id===to.value),batch=batch439();function batch439(){let targetGroup=dest.find(g=>g.id===to.value);return !start&&(group.split||patch410(group.device))&&(foh430(b)||patch410(targetGroup.device)||isMix243(targetGroup.device)||targetGroup.split)}
     let single=!batch;
     let freeOut=os.filter(v=>!portUsage59723(a,'outputs',v).length);
     let preferred=start||freeOut.find(o=>targetGroup.split&&/xlr/i.test(connector(a,'outputs',o)))||freeOut[0];
@@ -1755,7 +1803,8 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
     let out=select428(options(a,'outputs'),start||(!batch&&preferred)),target=select428(options(b,'inputs'),ts.find(t=>!edges.some(e=>e.b===b.id&&e.input===t)));
     let count=el('input','field');count.type='number';count.min=1;count.max=os.length;count.value=start?1:Math.min(os.length,ts.length);
     let box=el('div','');box.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px';
-    box.append(label('Spôsob',method),label('Od výstupu',out),label('Od vstupu',target),label('Počet',count));area.append(box);
+    box.append(label('Spôsob',method),label('Od výstupu',out),label('Od vstupu',target),label('Počet',count));let adv=el('details'),spare=el('input');spare.type='checkbox';spare.onchange=preview;
+    adv.append(el('summary','','Ďalšie možnosti'),box);area.append(label('Pripraviť aj káble pre nepoužité vstupy',spare),adv);
     let toggle=btn('Prepojiť viac portov',()=>{single=!single;preview()});
     area.prepend(toggle);let picks=el('div','columns430');area.append(picks);
     function one(){
@@ -1783,22 +1832,24 @@ function renderSignals597(root,inventory420=null,done420=null,direct421=false,in
        os.add(o);ts.add(t);if(issue)bad=true
       }
       let i=routing24(a).pairs.find(z=>z[1]===o)?.[0],z=routed243(a,o)[0];
-      x.info.textContent=[i&&!a.board427&&!isMix243(a)?i:'',z?.signal,issue||(!z?'Pripravené bez zdroja':'')].filter(Boolean).join(' · ');
+      x.info.textContent=[i&&!a.board427&&!isMix243(a)?i:'',z?.signal,issue||(!live439(a,o)?'Bez zdroja':'')].filter(Boolean).join(' · ');
       x.info.style.color=issue?'#ffbf74':'#b0c7bf'
      }
      apply.disabled=!chosen.length||bad;apply.textContent='Prepojiť označené ('+chosen.length+')';status.textContent=bad?'Oprav alebo odznač konflikty.':'Označené · '+chosen.length+' z '+rows.length;
      let extra=Math.max(0,...chosen.map(x=>previewInputs.indexOf(x.t.value)+1-portDef(b).inputs.length));
-     if(extra&&foh430(b))status.textContent+=' · FOH automaticky doplní vstupy ('+extra+')'
+     if(extra)status.textContent+=' · Pribudnú vstupy ('+extra+')';
+     if(!rows.length)status.textContent='Žiadny ďalší signál na prepojenie. Káble bez zdroja môžeš pripraviť vyššie.'
     }
     function preview(){
-     rows=[];list.replaceChildren();box.style.display=single?'none':'grid';picks.hidden=!single;list.hidden=single;
+     rows=[];adv.hidden=spare.parentElement.hidden=single;list.replaceChildren();box.style.display=single?'none':'grid';picks.hidden=!single;list.hidden=single;
      toggle.textContent=single?'Prepojiť viac portov':'Prepojiť jeden kábel';
      if(single){one();return}
      let filtered=group.ports.slice(os.indexOf(out.value)).filter(p=>!['pairs','odd'].includes(method.value)||Number(p.label.match(/\d+$/)?.[0])%2===(method.value==='odd'?1:0)).map(p=>p.v);
      for(let v of plan428(a,b,method.value,filtered[0],target.value,Math.max(1,Number(count.value)||1),method.value==='matrix'?os:filtered,ts)){
+      if(v.live===false&&!spare.checked)continue;
       let row=el('div',''),c=el('input'),o=select428(options(a,'outputs'),v.o),t=select428([['','Vyber IN'],...options(b,'inputs')],v.t),info=el('small','');
       row.style.cssText='display:grid;grid-template-columns:24px minmax(0,1fr) 14px minmax(0,1fr);align-items:center;gap:6px;border-bottom:1px solid #ffffff20;padding:5px';
-      info.style.gridColumn='2/-1';c.type='checkbox';c.checked=!conflict428(a,b,v.o,v.t,ts)&&(method.value!=='manual'||!!start);
+      info.style.gridColumn='2/-1';c.type='checkbox';c.checked=!conflict428(a,b,v.o,v.t,ts)&&(method.value!=='manual'||!!start)&&(spare.checked||v.live!==false);
       c.onchange=update;o.onchange=t.onchange=()=>{c.checked=true;update()};
       rows.push({c,o,t,info});row.append(c,o,el('span','','→'),t,info);list.append(row)
      }
@@ -2149,8 +2200,77 @@ function saveRoute(){if(!name.value.trim())name.value='Zapojenie '+new Date().to
   function portFailure415(a,b,data){let outs=portDef(a).outputs.filter(o=>(!data.output||o===data.output)&&!edges.some(e=>e.a===a.id&&e.output===o)),ins=portDef(b).inputs.filter(i=>(!(splitter410(b)||patch410(b))||!b.routing59724||routing24(b).pairs.some(x=>x[0]===i))&&(!data.input||i===data.input)&&!edges.some(e=>e.b===b.id&&e.input===i)),msg=[];if(!outs.length)msg.push('ZDROJ '+title(a)+': žiadny voľný OUT.');else if((splitter410(a)||patch410(a))&&edges.some(e=>e.b===a.id)&&!outs.some(o=>routed243(a,o).some(e=>!data.lineId242||e.lineId242===data.lineId242)))msg.push('ZDROJ '+title(a)+': voľné OUT nemajú požadované smerovanie.');if(!ins.length)msg.push('CIEĽ '+title(b)+((splitter410(b)||patch410(b))?' – '+capacity421(b):' – žiadny voľný IN.'));if(!msg.length)msg.push('ZDROJ '+title(a)+' → CIEĽ '+title(b)+': over kompatibilitu alebo vyber konkrétny signál a porty.');return msg.join('\n')}
   function edgeCheck410(e){if(virtual426(e)){let a=nodes.find(n=>n.id===e.a),b=nodes.find(n=>n.id===e.b),valid=!!(a&&b&&!e.detached414);return {a,b,x:'',y:'',valid,bad:false,busy:false,usable:valid}}let a=nodes.find(n=>n.id===e.a),b=nodes.find(n=>n.id===e.b),valid=!!(a&&b&&e.output&&e.input&&portDef(a).outputs.includes(e.output)&&portDef(b).inputs.includes(e.input)),x=connector(a,'outputs',e.output),y=connector(b,'inputs',e.input),bad=e.medium426!=='wireless'&&valid&&x&&y&&x!==y&&!inferCable(x,y),busy=valid&&edges.some(z=>z!==e&&((z.a===e.a&&z.output===e.output)||(z.b===e.b&&z.input===e.input)));return {a,b,x,y,valid,bad,busy,usable:valid&&!busy}}
   function technicalTrace410(line){let es=edges.filter(e=>e.lineId242===line.id),valid=es.filter(e=>edgeCheck410(e).usable),roots=line.startNode49?es.filter(e=>e.a===line.startNode49):es.filter(e=>!edges.some(z=>z.b===e.a)),good=new Set(roots.filter(e=>valid.includes(e)).map(e=>e.id));let changed=true;while(changed){changed=false;for(let e of valid){if(good.has(e.id))continue;let a=nodes.find(n=>n.id===e.a);if(a&&routed243(a,e.output).some(z=>good.has(z.id))){good.add(e.id);changed=true}}}return good}
-  function check410(){let p=el('dialog','member-dialog member-section-dialog graph5972picker io59723dialog');p.style.maxHeight='90dvh';p.style.overflowY='auto';p.append(el('h2','','Kontrola zapojenia'),el('p','muted small','Kontrola portov, smerovania a súvislosti pomenovaných liniek. Nejde o meranie reálneho audia. Automatické porty a predvolené smerovanie over podľa techniky.'));let counts={auto:0,manual:0,missing:0},traces=new Map(lines.map(l=>[l.id,technicalTrace410(l)]));if(!edges.length)p.append(el('p','muted','Zatiaľ nie sú vytvorené žiadne spojenia.'));for(let e of edges){let {a,b,x,y,valid,bad,busy}=edgeCheck410(e),incoming=edges.filter(z=>z.b===e.a),routed=valid?routed243(a,e.output):[],routingIssue=valid&&!isMix243(a)&&!(routing24(a).pairs.some(pair=>pair[1]===e.output)&&!routed.length)&&incoming.length>0&&!routed.some(z=>!e.lineId242||z.lineId242===e.lineId242),disconnected=valid&&traces.has(e.lineId242)&&!traces.get(e.lineId242).has(e.id),assumed=(!a?.routing59724&&path425(a).length>0)||!!a?.routing59724?.auto410||!!b?.routing59724?.auto410||!x||!y;if(virtual426(e)||e.medium426==='wireless')assumed=false;let status=!valid||busy||routingIssue||disconnected?'missing':e.portStatus410==='manual'&&!assumed&&!bad?'manual':'auto';counts[status]++;let reason=!valid?'Chýba platný port':bad?'Over kompatibilitu konektorov: '+x+' → '+y+' (môže byť potrebný adaptér alebo DI)' :busy?'Port je obsadený viacerými káblami':routingIssue?'Skontroluj '+title(a)+' → Smerovanie pre '+e.output:disconnected?'Nepotvrdená súvislá trasa od začiatku linky':virtual426(e)?media426[e.medium426]:assumed?'Over typy konektorov / predvolené smerovanie':status==='manual'?'Ručne potvrdené porty':'Automatické alebo staršie neoverené porty';let item=btn(title(a)+' '+(virtual426(e)?media426[e.medium426]:port426(a,'outputs',e.output))+' → '+title(b)+' '+(virtual426(e)?'':port426(b,'inputs',e.input))+' · '+reason,()=>{p.close();editCable244(e.id)},'graph5972edgepick');item.style.borderLeft='4px solid '+(status==='missing'?'#eab308':status==='manual'?'#22c55e':'#94a3b8');p.append(item)}for(let l of lines){let trace=traces.get(l.id);for(let n of nodes.filter(n=>!isMix243(n)&&(splitter410(n)||patch410(n)||routing24(n).pairs.length))){let incoming=edges.filter(e=>e.b===n.id&&e.lineId242===l.id&&trace.has(e.id));for(let e of incoming){let outs=routing24(n).pairs.filter(x=>x[0]===e.input).map(x=>x[1]);let open=outs.filter(o=>!edges.some(z=>z.a===n.id&&z.output===o&&trace.has(z.id)));if(!outs.length||open.length===outs.length){counts.missing++;let item=el('p','small',l.name+' · '+title(n)+' '+e.input+' · '+(!outs.length?'Chýba vnútorné smerovanie':'Bez pokračovania: '+open.join(', ')));item.style.borderLeft='4px solid #eab308';p.append(item)}}}}for(let n of nodes){let msg=diff422(n);if(msg){counts.missing++;let item=el('p','small',title(n)+' · '+msg);item.style.whiteSpace='pre-line';p.append(item)}}p.insertBefore(el('p','small',`Ručne potvrdené: ${counts.manual} · Na overenie: ${counts.auto} · Upozornenia: ${counts.missing}`),p.children[2]||null);p.append(btn('Zavrieť',()=>p.close()));p.onclose=()=>p.remove();document.body.append(p);p.showModal()}
-  // DEV 15: plan fanout before changing physical ports or cables.
+  function ends439(e,a,b){
+ return [['outputs',a,e.output,'left439'],['inputs',b,e.input,'right439']].map(([dir,n,v,k])=>{
+  let t=connector(n,dir,v);
+  return e[k]?.port===v&&e[k]?.node===n.id?e[k].type:!t||/combo|neurčen|neznám|bezdrôt/i.test(t)?'':t
+ })
+}
+function plugs439(e,a,b,out,inp){
+ let grid=el('div','pair439'),fields=[],draft;
+ function refresh(){
+  draft={...e,output:out.value,input:inp.value};grid.replaceChildren();fields=[];
+  ends439(draft,a,b).forEach((value,i)=>{
+   let opts=[...new Set(['',...portTypes59723.filter(t=>!/combo|bezdrôt/i.test(t)),'TS 6,35 mm','TRS 6,35 mm','TRS 3,5 mm',value])];
+   let f=select428(opts.map(t=>[t,t||'Neurčená']),value);
+   fields.push(f);grid.append(label(i?'Koncovka pri vstupe':'Koncovka pri výstupe',f))
+  })
+ }
+ refresh();
+ return {grid,refresh,save(){
+  let changed=false;
+  ends439(draft,a,b).forEach((v,i)=>{
+   let k=i?'right439':'left439',port=i?draft.input:draft.output,node=i?b.id:a.id,type=fields[i].value;
+   if(e[k]?.port!==port)delete e[k];
+   if(type!==v){changed=true;if(type)e[k]={node,port,type};else delete e[k]}
+  });
+  if(changed)e.cable=fields.every(f=>f.value)?fields.map(f=>f.value).join(' → '):''
+ }}
+}
+function check410(){
+ let p=popup428('Kontrola zapojenia'),issues=[],missing=[];
+ p.classList.add('panel439');
+ for(let e of edges){
+  let {a,b,valid,busy}=edgeCheck410(e);
+  if(!a||!b){issues.push({text:'V spojení chýba zariadenie. Skontroluj bloky na ploche.'});continue}
+  let path=endpoint434(a,'outputs',e.output||'')+' → '+endpoint434(b,'inputs',e.input||'');
+  let warn=text=>issues.push({path,text,go:()=>editCable244(e.id,text)});
+  if(!valid){warn('Spojenie nemá platný port. Vyber dostupný výstup a vstup.');continue}
+  if(busy){warn('Jeden port používa viac káblov. Vyber voľný port.');continue}
+  if(virtual426(e))continue;
+  if(issue414(e)==='!')issues.push({path,text:'Na '+e.output+' nie je nasmerovaný žiadny vstup. Vyber vstup v smerovaní zariadenia '+title(a)+'.',go:()=>editDevice49(a,'routing')});
+  if(!e.medium426||e.medium426==='cable'){
+   let [x,y]=ends439(e,a,b);
+   if(!x||!y)missing.push({e,a,b,path})
+  }
+ }
+ p.append(el('strong','result439',!edges.length?'Schéma zatiaľ nemá spojenia.':issues.length?'Problémy v schéme · '+issues.length:'V schéme sa nenašli zjavné problémy.'),el('div','muted','Bloky · '+nodes.length+'    /    Spojenia · '+edges.length));
+ for(let it of issues){
+  let row=el('section','row439 warn439');row.append(el('strong','',it.path||''),el('div','',it.text));
+  if(it.go)row.append(btn('Otvoriť nastavenia',()=>{p.close();it.go()}));p.append(row)
+ }
+ let differences=nodes.filter(n=>diff422(n));
+ if(differences.length){
+  let group=el('details','row439');group.append(el('summary','','Odlišnosti od inventára · '+differences.length));
+  for(let n of differences){let row=el('section','row439');warning422(n,row);row.append(btn('Porty · '+title(n),()=>{p.close();editDevice49(n,'io')}));group.append(row)}
+  p.append(group)
+ }
+ if(missing.length){
+  let d=el('details','row439'),save=[],ready=false;
+  d.append(el('summary','','Neúplné údaje o koncovkách · '+missing.length+'×'),el('p','muted','Doplnenie je voliteľné. Ovplyvní popis kábla v schéme. Inventár zostane bez zmeny.'));
+  d.ontoggle=()=>{
+   if(!d.open||ready)return;ready=true;
+   for(let {e,a,b,path} of missing){
+    let row=el('section','row439'),plug=plugs439(e,a,b,{value:e.output},{value:e.input});
+    row.append(el('strong','',path),plug.grid);d.append(row);save.push(plug.save)
+   }
+   d.append(btn('Uložiť koncovky',()=>{snapshot();save.forEach(fn=>fn());p.close();draw();check410()},'primary save439'))
+  };p.append(d)
+ }
+ p.append(el('small','muted','Kontrola vychádza zo schémy. Skutočný zvuk a kompatibilitu techniky neoveruje.'));
+ p.showModal()
+}
+// DEV 15: plan fanout before changing physical ports or cables.
   function fanPlan415(a,b,data){
     let ad=portDef(a),bd=portDef(b),pairs=routing24(a).pairs,plan=[],missing=[],usedOut=new Set(edges.filter(e=>e.a===a.id).map(e=>e.output)),usedIn=new Set(edges.filter(e=>e.b===b.id).map(e=>e.input)),virtual=[...bd.inputs],existing=0;
     for(let i of ad.inputs){let incoming=edges.find(e=>e.b===a.id&&e.input===i&&edgeCheck410(e).valid);if(!incoming||data.lineId242&&incoming.lineId242!==data.lineId242)continue;
@@ -2206,6 +2326,14 @@ function saveRoute(){if(!name.value.trim())name.value='Zapojenie '+new Date().to
   }
   function cableLabel412(e){let blocked=e.autoSignal412&&!e.signal&&blocked425(e);if(blocked)return 'Chýba smerovanie · '+title(blocked);return e.signal||e.detached414?.signal||(e.autoSignal412?'Pripravené':title(nodes.find(n=>n.id===e.a)))||'Audio'}
   function addEdge(a,b,extra={}){if(!a||!b||a===b)return;let data={...lineFields(),...extra};let aa=nodes.find(n=>n.id===a),bb=nodes.find(n=>n.id===b);let incoming412=edges.filter(e=>e.b===a);let explicit412=lines.find(l=>l.id===data.lineId242);let manual412=!!explicit412&&!explicit412.autoRoot412&&!incoming412.length&&!isMix243(aa);data.autoSignal412=!manual412&&!extra.lockSignal412;delete data.lockSignal412;if(data.autoSignal412){delete data.lineId242;delete data.signal;delete data.color;if(incoming412.length&&extra.output){let rs=routed243(aa,extra.output);if(rs.length===1&&rs[0].lineId242)data.lineId242=rs[0].lineId242}}if(isMix243(aa)){data.autoSignal412=true;data.color=neutral243;data.mixed412=true;delete data.lineId242;delete data.signal}if(!extra.output&&!extra.input&&splitter410(aa)&&bb&&!bb.gearId&&!bb.type49&&!bb.type48&&!isMix243(bb)&&!splitter410(bb)&&!patch410(bb)){let available=new Set(portDef(aa).outputs.filter(o=>!edges.some(e=>e.a===a&&e.output===o)).flatMap(o=>routed243(aa,o).map(e=>e.id)));if(available.size>1){let choice=prompt('Zariadenie '+title(bb)+' môže dostať viac signálov zo zdroja '+title(aa)+'. Aký je jeho typ?\n1 – Mixpult (viac vstupov)\n2 – Bežné zariadenie (vyber konkrétny OUT ručne)\n0 – Zrušiť','1');if(choice==='1')bb.type49='Mixpult';else {feedback=choice==='2'?'Vyber konkrétny výstup na '+title(aa):'Spojenie zrušené';return}}}if(!extra.output&&!extra.input&&splitter410(aa)&&isMix243(bb)&&edges.some(e=>e.b===a&&e.input)){let result=fanout411(aa,bb,{...data,lineId242:''});return result||edges.find(e=>e.a===a&&e.b===b)}if(mode==='simple'&&!extra.medium426&&!data.output&&!data.input){let existing=edges.find(e=>e.a===a&&e.b===b&&!virtual426(e)&&(!data.lineId242||e.lineId242===data.lineId242));if(existing)return existing;data.logical48=true;}let source=nodes.find(n=>n.id===a),gear=registry.find(g=>g.id===source?.gearId);if(!extra.output&&data.lineId242&&/mix|mixáž/i.test([gear?.type,gearCat(gear||{}),title(source)].join(' '))&&edges.some(e=>e.b===a&&e.lineId242===data.lineId242)){delete data.lineId242;delete data.signal;delete data.color}if(data.output&&data.input){let same=edges.find(e=>e.a===a&&e.b===b&&e.output===data.output&&e.input===data.input);if(same)return same;let drafts=edges.filter(e=>e.a===a&&e.b===b&&!virtual426(e)&&(!e.output||!e.input)&&(!e.output||e.output===data.output)&&(!e.input||e.input===data.input));let matching=drafts.filter(e=>!e.lineId242||!data.lineId242||e.lineId242===data.lineId242);if(matching.length)drafts=matching;let draft=drafts.length===1?drafts[0]:null;if(drafts.length>1){let choice=prompt('Viac rozpracovaných spojení. Vyber číslo alebo 0 pre nový kábel:\n'+drafts.map((e,i)=>(i+1)+'. '+(e.signal||'Bez názvu')+' '+(e.output||'—')+' → '+(e.input||'—')).join('\n'),'1');if(choice===null||!/^\d+$/.test(choice)||Number(choice)>drafts.length)return;draft=drafts[Number(choice)-1]}if(draft){if(draft.lineId242&&data.lineId242&&draft.lineId242!==data.lineId242&&!confirm('Existujúce spojenie patrí k inej linke. Použiť nový signál?'))return;if(draft.lineId242&&!data.lineId242){let l=lines.find(x=>x.id===draft.lineId242);if(l)Object.assign(data,{lineId242:l.id,signal:l.name,color:l.color})}Object.assign(draft,data,{portStatus410:'manual'});let l=lines.find(x=>x.id===draft.lineId242);if(l&&!l.startNode49&&!edges.some(x=>x!==draft&&x.lineId242===l.id))l.startNode49=a;delete draft.logical48;return draft}}else{let same=edges.find(e=>e.a===a&&e.b===b&&!e.output&&!e.input&&e.lineId242===data.lineId242);if(same)return same}if(!data.output||!data.input){let savedNodes413=variantClone596(nodes);if(!autoPorts410(nodes.find(n=>n.id===a),nodes.find(n=>n.id===b),data)){nodes.splice(0,nodes.length,...savedNodes413);if(!confirm(portFailure415(nodes.find(n=>n.id===a),nodes.find(n=>n.id===b),data)+'\n\nVytvoriť iba blokové spojenie bez úplného I/O? Zrušiť = nevytvoriť spojenie.')){feedback='Spojenie nevytvorené · uprav I/O alebo vyber porty';return;}data.logical48=true;data.portStatus410='missing';}}else if(data.output&&data.input)data.portStatus410='manual';let e={id:uid(),a,b,output:'',input:'',cable:'',note:'',...data};let l=lines.find(x=>x.id===e.lineId242);if(l&&!edges.some(x=>x.lineId242===l.id))l.startNode49=a;if(e.medium426==='wireless')e.cable='';edges.push(e);autoSignals412();if(e.input&&splitter410(bb)){let targets=[...new Set(edges.filter(z=>z.a===b&&z.fanout411&&z.portStatus410==='auto').map(z=>z.b))];for(let id of targets){let target=nodes.find(n=>n.id===id);if(target)reconcile414(bb,[id])}}return e}
+  function place439(){
+ let w=blockW46(),h=blockH46(),left=Math.ceil((Number(viewport.scrollLeft)||0)/zoom)+18,top=Math.ceil((Number(viewport.scrollTop)||0)/zoom)+18;
+ let cols=Math.max(1,Math.floor(((Number(viewport.clientWidth)||800)/zoom+12)/(w+48)));
+ for(let j=0;;j++)for(let k=0;k<cols;k++){
+  let x=left+k*(w+48),y=top+j*(h+32);
+  if(!nodes.some(n=>Math.abs(n.x-x)<w+12&&Math.abs(n.y-y)<h+12))return {x,y}
+ }
+}
   function findPos(x,y){x=Math.max(12,Math.round(x/10)*10);y=Math.max(12,Math.round(y/10)*10);while(nodes.some(n=>Math.abs(n.x-x)<145&&Math.abs(n.y-y)<125))y+=140;return {x,y}}
   function parts425(host,g){
    if(!g||boardType427(g))return;
@@ -2234,7 +2362,7 @@ function saveRoute(){if(!name.value.trim())name.value='Zapojenie '+new Date().to
   }
   function reveal(n){viewport.scrollLeft=Math.max(0,(n.x+65)*zoom-viewport.clientWidth/2);viewport.scrollTop=Math.max(0,(n.y+48)*zoom-viewport.clientHeight/2)}
   function addBlock(insert=false){insertPending=insert;if(!insert)addMode='free';showInventory=true;workspace.classList.remove('hideInventory');draw();invSearch.focus({preventScroll:true});if(window.innerWidth<=900){mobileTab='inventory';draw();invSearch.focus({preventScroll:true})}}
-  function pickDevice(n){if(n.gearId&&used430(n.gearId)){openBoard427(used430(n.gearId));return}if(inner427&&n.gearId&&(n.gearId===inner427.gear.id||boardType427(registry.find(g=>g.id===n.gearId))))return;lastCompleted=null;let a=nodes.find(n=>n.id===selected),e=edges.find(e=>e.id===edgeId),insert=insertPending&&!!e,from=insert?nodes.find(n=>n.id===e.a):addMode==='chain'&&!portStart?a:null,to=insert?nodes.find(n=>n.id===e.b):null,existing=n.gearId&&nodes.find(x=>x.gearId===n.gearId);if(existing){if(insert){alert('Existujúci blok vyber cez Spojiť / vetviť.');return}if(connecting&&a&&a.id!==existing.id){if((a.board427||existing.board427||foh430(existing)||portDef(a).outputs.length>1||portDef(existing).inputs.length>1)&&portDef(a).outputs.length&&portDef(existing).inputs.length){connecting=false;draw();patch428(a,existing);return}snapshot();addEdge(a.id,existing.id)}selected=existing.id;if(lineNow()&&!lineNow().lastNode)rememberLine(existing);if(compactConnect){if(portStart?.reverse)compactSource=existing.id;else if(portStart)compactTarget=existing.id;else if(compactSource&&compactSource!==existing.id){compactTarget=existing.id;chooseTarget48=false}else{compactSource=existing.id;compactTarget=''}}feedback='Na ploche: '+title(existing);edgeId='';connecting=false;draw();reveal(existing);return}snapshot();let pos=findPos(from?from.x+170:20+(nodes.length%5)*170,from?from.y:24+Math.floor(nodes.length/5)*140);if(to){if(to.x>from.x&&Math.abs(to.y-from.y)<50){let oldX=to.x;for(let block of nodes)if(block.x>=oldX)block.x+=170;pos=findPos(oldX,from.y)}else pos=findPos((from.x+to.x)/2,(from.y+to.y)/2+130)}else if(!from&&nodes.length){pos=findPos(20,Math.max(...nodes.map(n=>n.y))+140)}let nn={...n,id:uid(),...pos};if(nn.gearId){let g=registry.find(x=>x.id===nn.gearId);if(g)nn.type49=gearCat(g)==='Mixážne pulty'?'Mixpult':g.type;ports[nn.gearId]=physical420(g,defaults419[nn.gearId],defaultPorts46(nn));if(ports[nn.gearId]?.routingDefault)nn.routing59724=variantClone596(ports[nn.gearId].routingDefault)}else if(!nn.ports)nn.ports=defaultPorts46(nn);nodes.push(nn);init410(nn);let source427=registry.find(x=>x.id===nn.gearId);if(boardType427(source427)&&source427.details?.board427)applyBoard427(nn,source427.details.board427);if(compactConnect&&!r.id)compactLayout47=true;if(compactConnect){if(portStart?.reverse)compactSource=nn.id;else if(portStart)compactTarget=nn.id;else if(!compactSource)compactSource=nn.id;else if(compactSource!==nn.id){compactTarget=nn.id;chooseTarget48=false}}feedback='✓ Pridané: '+title(nn);if(insert&&e&&from&&to){edges=edges.filter(x=>x.id!==e.id);addEdge(e.a,nn.id,{output:e.output||'',cable:e.cable||'',note:e.note||'',signal:e.signal||'',color:e.color,lineId242:e.lineId242});addEdge(nn.id,e.b,{input:e.input||'',signal:e.signal||'',color:e.color,lineId242:e.lineId242})}else if(from){if((from.board427||nn.board427||foh430(nn))&&portDef(from).outputs.length&&portDef(nn).inputs.length)patch428(from,nn);else addEdge(from.id,nn.id)}selected=nn.id;addMode='free';rememberLine(nn);edgeId='';connecting=false;insertPending=false;draw();reveal(nn);if(mode==='detail'&&!portDef(nn).inputs?.length&&!portDef(nn).outputs?.length){showDetail=true;workspace.classList.remove('hideDetail');draw()}}
+  function pickDevice(n){if(n.gearId&&used430(n.gearId)){openBoard427(used430(n.gearId));return}if(inner427&&n.gearId&&(n.gearId===inner427.gear.id||boardType427(registry.find(g=>g.id===n.gearId))))return;lastCompleted=null;let a=nodes.find(n=>n.id===selected),e=edges.find(e=>e.id===edgeId),insert=insertPending&&!!e,from=insert?nodes.find(n=>n.id===e.a):addMode==='chain'&&!portStart?a:null,to=insert?nodes.find(n=>n.id===e.b):null,existing=n.gearId&&nodes.find(x=>x.gearId===n.gearId);if(existing){if(insert){alert('Existujúci blok vyber cez Spojiť / vetviť.');return}if(connecting&&a&&a.id!==existing.id){if((a.board427||existing.board427||foh430(existing)||portDef(a).outputs.length>1||portDef(existing).inputs.length>1)&&portDef(a).outputs.length&&portDef(existing).inputs.length){connecting=false;draw();patch428(a,existing);return}snapshot();addEdge(a.id,existing.id)}selected=existing.id;if(lineNow()&&!lineNow().lastNode)rememberLine(existing);if(compactConnect){if(portStart?.reverse)compactSource=existing.id;else if(portStart)compactTarget=existing.id;else if(compactSource&&compactSource!==existing.id){compactTarget=existing.id;chooseTarget48=false}else{compactSource=existing.id;compactTarget=''}}feedback='Na ploche: '+title(existing);edgeId='';connecting=false;draw();reveal(existing);return}snapshot();let pos=findPos(from?from.x+170:20+(nodes.length%5)*170,from?from.y:24+Math.floor(nodes.length/5)*140);if(to){if(to.x>from.x&&Math.abs(to.y-from.y)<50){let oldX=to.x;for(let block of nodes)if(block.x>=oldX)block.x+=170;pos=findPos(oldX,from.y)}else pos=findPos((from.x+to.x)/2,(from.y+to.y)/2+130)}else if(!from)pos=place439();let nn={...n,id:uid(),...pos};if(nn.gearId){let g=registry.find(x=>x.id===nn.gearId);if(g)nn.type49=gearCat(g)==='Mixážne pulty'?'Mixpult':g.type;ports[nn.gearId]=physical420(g,defaults419[nn.gearId],defaultPorts46(nn));if(ports[nn.gearId]?.routingDefault)nn.routing59724=variantClone596(ports[nn.gearId].routingDefault)}else if(!nn.ports)nn.ports=defaultPorts46(nn);nodes.push(nn);init410(nn);let source427=registry.find(x=>x.id===nn.gearId);if(boardType427(source427)&&source427.details?.board427)applyBoard427(nn,source427.details.board427);if(compactConnect&&!r.id)compactLayout47=true;if(compactConnect){if(portStart?.reverse)compactSource=nn.id;else if(portStart)compactTarget=nn.id;else if(!compactSource)compactSource=nn.id;else if(compactSource!==nn.id){compactTarget=nn.id;chooseTarget48=false}}feedback='✓ Pridané: '+title(nn);if(insert&&e&&from&&to){edges=edges.filter(x=>x.id!==e.id);addEdge(e.a,nn.id,{output:e.output||'',cable:e.cable||'',note:e.note||'',signal:e.signal||'',color:e.color,lineId242:e.lineId242});addEdge(nn.id,e.b,{input:e.input||'',signal:e.signal||'',color:e.color,lineId242:e.lineId242})}else if(from){if((from.board427||nn.board427||foh430(nn)||((splitter410(from)||patch410(from))&&(patch410(nn)||isMix243(nn)||splitter410(nn))))&&portDef(from).outputs.length&&portDef(nn).inputs.length)patch428(from,nn);else addEdge(from.id,nn.id)}selected=nn.id;addMode='free';rememberLine(nn);edgeId='';connecting=false;insertPending=false;draw();if(from||nn.y*zoom+blockH46()*zoom>viewport.scrollTop+viewport.clientHeight)reveal(nn);if(mode==='detail'&&!portDef(nn).inputs?.length&&!portDef(nn).outputs?.length){showDetail=true;workspace.classList.remove('hideDetail');draw()}}
   function selectNode(id){if(portStart){selected=id;edgeId='';showDetail=true;draw();return}insertPending=false;showDetail=!hidden431;workspace.classList.toggle('hideDetail',!showDetail);if(connecting&&selected&&selected!==id&&multi45.size<=1){
  let a=nodes.find(x=>x.id===selected),b=nodes.find(x=>x.id===id);
  if(a&&b&&portDef(a).outputs.length&&portDef(b).inputs.length&&(a.board427||b.board427||portDef(a).outputs.length>1||portDef(b).inputs.length>1)){
@@ -2313,10 +2441,6 @@ function scan438(id,reverse){
   let state=JSON.stringify([node.id,pin]);if(seen.has(state))continue;
   seen.add(state);reach.add(node.id);
   let usable=p=>!last||(reverse?through429(node,p,pin):through429(node,pin,p));
-  for(let p of audio430(portDef(node),dir)){
-   if(portUsage59723(node,dir,p).length||inner427?.external434?.some(x=>x.id===node.id&&x.dir===dir&&x.port===p)||!usable(p))continue;
-   free.push({...item,p,dir})
-  }
   for(let e of edges){
    if(e[side]!==node.id||e.detached414||!edgeCheck410(e).usable||!usable(e[key]))continue;
    queue.push({node:nodes.find(n=>n.id===e[reverse?'a':'b']),path:path.concat(e)})
@@ -2324,80 +2448,6 @@ function scan438(id,reverse){
  }
  return {queue,free,reach}
 }
-function gap438(a,b){
- let left=scan438(a,false),right=scan438(b,true),blocks=[],options=[];
- for(let l of left.queue)for(let r of right.queue){
-  if(!l.node||l.node!==r.node||!l.path.length||!r.path.length)continue;
-  let i=l.path.at(-1).input,o=r.path.at(-1).output;
-  let pins=l.node.board427?.exposed427;
-  if(pins&&pins.find(p=>p.dir==='inputs'&&p.name===i)?.id!==pins.find(p=>p.dir==='outputs'&&p.name===o)?.id)continue;
-  if(i&&o&&!through429(l.node,i,o))blocks.push({l,r,i,o})
- }
- if(!blocks.length)for(let l of left.free)for(let r of right.free){
-  if(l.node===r.node||!l.path.length||!r.path.length||(!l.node.board427&&right.reach.has(l.node.id))||(!r.node.board427&&left.reach.has(r.node.id)))continue;
-  if(isMix243(l.node)||isMix243(r.node)||l.path.some(e=>isMix243(nodes.find(n=>n.id===e.b))))continue;
-  if(l.path.some(e=>r.path.some(z=>z.id===e.id)))continue;
-  let x=connector(l.node,l.dir,l.p),y=connector(r.node,r.dir,r.p);
-  if(x&&y&&x!==y&&!inferCable(x,y))continue;
-  options.push({l,r})
- }
- return {blocks,options,left,right}
-}
-function diagnose438(a,b,body,msg,active){
- let f=finder437,g=gap438(a,b),h=gap438(b,a);
- let blocks=g.blocks.concat(h.blocks),options=g.options.concat(h.options);
- let list=blocks.length?blocks:options;
- let ids=new Set();
- function mark(x){active.add(anchor426(x.node).id);for(let e of x.path){ids.add(e.id);for(let id of [e.a,e.b])active.add(anchor426(nodes.find(n=>n.id===id)).id)}}
- function describe(x){return endpoint434(x.node,x.dir,x.p)}
- if(!list.length){
-  msg('Zariadenia nemajú súvislú trasu.');
-  let sides=[g,h].filter(x=>x.left.queue.length>1&&x.right.queue.length>1);
-  if(sides.length===1){
-   let s=sides[0],ends=s.right.queue.filter(x=>x.path.length===1);
-   if(ends.length===1){let e=ends[0].path[0];mark(ends[0]);msg('Do cieľa vedie spojenie z '+endpoint434(ends[0].node,'outputs',e.output)+'.')}
-   msg('Miesto prerušenia sa nedá jednoznačne určiť.')
-  }
-  return ids
- }
- let pairs=new Set(list.map(({l,r})=>JSON.stringify([l.node.id,r.node.id])));
- for(let {l,r} of list){mark(l);mark(r)}
- if(pairs.size>1||blocks.length>1){
-  msg('Trasa je prerušená. Existuje viac možných vetiev. Skontroluj zvýraznené úseky.');return ids
- }
- let {l,r,i,o}=list[0];
- if(blocks.length){
-  let n=l.node;
-  msg('Skontroluj '+title(n)+' · '+port426(n,'inputs',i)+' → '+port426(n,'outputs',o));
-  msg(n.board427?'V zostave chýba priechod medzi týmito portmi.':'V matici nie je prepojený vstup s výstupom.');
-  body.append(btn(n.board427?'Otvoriť zostavu':'Otvoriť smerovanie',()=>{close437();if(n.board427)openBoard427(n);else editDevice49(n,'routing','outputs',o)}));
-  return ids
- }
- msg('Trasa je prerušená.');
- msg('Od zdroja · '+[l.path[0].a,...l.path.map(e=>e.b)].map(id=>f.labels.get(id)).join(' → '));
- msg('K cieľu · '+[r.node.id,...r.path.slice().reverse().map(e=>e.b)].map(id=>f.labels.get(id)).join(' → '));
- let box=el('div','gap438'),line=el('div'),select=select428(options.map(({l,r},j)=>[String(j),describe(l)+' → '+describe(r)]),'0');
- let current=()=>options[Number(select.value)||0];
- function update(){
-  let pair=current();line.textContent=describe(pair.l)+' → '+describe(pair.r);
-  ids.clear();active.clear();mark(pair.l);mark(pair.r);f.gap=pair
- }
- update();box.append(el('strong','','Možný chýbajúci kábel'),line);
- if(options.length>1){select.setAttribute('aria-label','Vyber porty');select.onchange=()=>{update();drawLines()};box.append(select)}
- let note=el('div');box.append(note);
- box.append(btn('Zobraziť porty',()=>{let {l,r}=current();note.textContent=[l,r].map(x=>describe(x)+' · '+(connector(x.node,x.dir,x.p)||'neurčený konektor')).join(' → ')}));
- box.append(btn('Prepojiť',()=>{
-  let {l,r}=current();
-  if(!confirm('Vytvoriť káblové spojenie v schéme?\n'+describe(l)+' → '+describe(r)))return;
-  if(!gap438(l.path[0].a,r.path[0].b).options.some(x=>x.l.node===l.node&&x.r.node===r.node&&x.l.p===l.p&&x.r.p===r.p)){msg('Porty sa zmenili. Vyber trasu znova.');return}
-  close437();snapshot();
-  addEdge(l.node.id,r.node.id,{output:l.p,input:r.p,medium426:'cable',lineId242:'',cable:inferCable(connector(l.node,l.dir,l.p),connector(r.node,r.dir,r.p))});
-  draw();start437();if(finder437){finder437.a=a;finder437.b=b;render437(true)}
- },'primary'));
- body.append(box);msg('Oranžová čiara označuje návrh. Pred prepojením over typ signálu a konektory.');
- return ids
-}
-
 function close437(){
  if(!finder437)return;
  let f=finder437;finder437=null;f.box.remove();highlight433=f.prev;
@@ -2444,8 +2494,8 @@ function render437(sync=false){
  if(sync)for(let k of ['a','b'])f.inputs[k].value=f.labels.get(f[k])||'';
  body.replaceChildren();
  let msg=t=>body.append(el('p','',t)),by=id=>nodes.find(x=>x.id===id);
- f.gap=null;
- let result=a&&b&&a!==b?routes437(a,b):null,partial=null,active=new Set([a,b]);
+ 
+ let result=a&&b&&a!==b?routes437(a,b):null,active=new Set([a,b]);
  if(result){
   let back=routes437(b,a);
   result.paths.push(...back.paths);result.limit ||= back.limit
@@ -2455,7 +2505,7 @@ function render437(sync=false){
  else if(a===b)msg('Vyber dva rôzne bloky.');
  else if(!path){
   if(result.limit)msg('Hľadanie dosiahlo limit. Skús kratší úsek.');
-  else partial=diagnose438(a,b,body,msg,active);
+  else msg('Medzi vybranými zariadeniami nie je súvislá trasa signálu.');
  }else{
   let nav=el('div','actions437'),size=result.paths.length;
   if(size>1){
@@ -2481,15 +2531,11 @@ function render437(sync=false){
   let id=block.dataset.node45;
   block.dataset.find437=id===a||id===b?'end':!a&&!b?'':active.has(id)?'on':'off'
  }
- highlight433=partial||new Set(path?.map(e=>e.id)||[]);q.classList.toggle('still437',!f.run);drawLines()
+ highlight433=new Set(path?.map(e=>e.id)||[]);q.classList.toggle('still437',!f.run);drawLines()
 }
 
 function inside437(n,i,o){let steps=[];return through429(n,i,o,steps)?steps:null}
 function drawLines(){svg.replaceChildren();
- if(finder437?.gap){
-  let {l,r}=finder437.gap,a=anchor426(l.node),b=anchor426(r.node);
-  svg.append(svg594('path',{d:path428(routeLine(a,b,8,8),a,b),fill:'none',stroke:'#ffa443','stroke-width':4,'stroke-dasharray':'7 6','pointer-events':'none'}))
- }
  let occupied430=[];let probe=probe428&&nodes.find(x=>x.id===probe428.id),running=!!highlight433||!!probe||animate45,reachable=highlight433|| (probe?trace428(probe,probe428.input):animate45?reachable46():new Set());let bundles=new Map(),rep=id=>anchor426(nodes.find(n=>n.id===id))?.id||id;
    for(let e of edges){if(rep(e.a)===rep(e.b))continue;let k=JSON.stringify([rep(e.a),rep(e.b)]);if(!bundles.has(k))bundles.set(k,[]);bundles.get(k).push(e)}for(let group of bundles.values()){let e=(!finder437&&group.find(x=>x.id===edgeId))||group.find(x=>reachable.has(x.id))||group[0],grouped=group.length>1&&!group.some(x=>x.id===edgeId);let a=nodes.find(n=>n.id===rep(e.a)),b=nodes.find(n=>n.id===rep(e.b));if(!a||!b)continue;let distinct=(side,id)=>[...new Set(edges.filter(x=>rep(x[side])===id).map(x=>rep(x[side==='a'?'b':'a'])))],out=distinct('a',a.id),inc=distinct('b',b.id),offset=(list,id)=>list.length<2?0:(list.indexOf(id)/(list.length-1)-.5)*(blockH46()-20);let pts=routeLine(a,b,offset(out,b.id),offset(inc,a.id)),d=path428(pts,a,b),[u,v]=pts.at(-1),angle=Math.atan2(v-pts.at(-2)[1],u-pts.at(-2)[0])*180/Math.PI,color=grouped?'#91a99c':edgeColor(e,a,b),focus48=running&&reachable.size>0,lit48=group.some(x=>reachable.has(x.id)),issues=group.map(issue414).filter(Boolean);if(lit48)color=highlight433?'#62efc6':probe?'#38e7e1':lineNow()?.color||color;if(issues.length)color=issues.includes('×')?'#e06363':'#e0ad45';if(e.id===edgeId)svg.append(svg594('path',{d,fill:'none',stroke:'#fff','stroke-width':6,opacity:.65,'pointer-events':'none'}));let p=svg594('path',{d,fill:'none',stroke:color,'stroke-width':grouped?(focus48&&lit48?2:6):e.id===edgeId?3:e.mixed412?3.5:2,opacity:focus48&&!lit48?.22:focus48&&grouped?.25:1,'stroke-linejoin':'round','pointer-events':'none'}),hit=svg594('path',{d,fill:'none',stroke:'transparent','stroke-width':18,'pointer-events':'stroke',class:'graph5972hit'});if(issues.length)p.setAttribute('stroke-dasharray','5 5');else if(virtual426(e)||e.medium426==='wireless')p.setAttribute('stroke-dasharray',e.medium426==='acoustic'?'2 6':e.medium426==='wireless'?'10 4 2 4':'8 5');if(running&&!issues.length&&!grouped&&reachable.has(e.id)){p.classList.add('flow45');p.setAttribute('stroke-width','4')}let clickTimer49;hit.onclick=()=>{clearTimeout(clickTimer49);clickTimer49=setTimeout(()=>{if(group.length>1)pickBundle(group);else selectEdge(e.id)},220)};hit.ondblclick=ev=>{ev.preventDefault();clearTimeout(clickTimer49);if(group.length>1)pickBundle(group,true);else editCable244(e.id)};svg.append(p,hit,svg594('path',{transform:`rotate(${angle} ${u} ${v})`,d:`M${u-7} ${v-5} L${u} ${v} L${u-7} ${v+5}`,fill:'none',stroke:color,'stroke-width':2,'pointer-events':'none'}));if(running&&grouped&&group.some(x=>reachable.has(x.id)&&!issue414(x))){let flow=svg594('path',{d,fill:'none',stroke:finder437?'#55e6bd':probe?'#38e7e1':lineNow()?.color||color,'stroke-width':5,'stroke-linecap':'round','pointer-events':'none'});flow.classList.add('flow45');svg.append(flow)}let external=e.autoSignal412&&fromParent428.get(e.id);let txt=grouped?(lit48&&group.filter(x=>reachable.has(x.id)).length===1?((finder437?'A → B':probe?'Test':lineNow()?.name||'Signál')+' → '+port426(nodes.find(n=>n.id===e.b),'inputs',e.input)):group.length+' spojení'):external?.signal||e.signal||e.detached414?.signal||[port426(nodes.find(n=>n.id===e.a),'outputs',e.output),port426(nodes.find(n=>n.id===e.b),'inputs',e.input)].join(' → ');if(!external&&!grouped&&e.autoSignal412&&!e.signal&&blocked425(e))txt='⚠ '+cableLabel412(e);if(!grouped&&(virtual426(e)||e.medium426==='wireless'))txt=(e.medium426==='wireless'?'TX ⇢ RX':media426[e.medium426])+(txt?' · '+txt:'');if(issues.length)txt=(issues.includes('×')?'× ':'! ')+(txt||'Spojenie')+(grouped?' ('+issues.length+')':'');if(txt){let seg=pts.slice(1).map((p,i)=>[pts[i],p]).sort((a,b)=>Math.hypot(b[1][0]-b[0][0],b[1][1]-b[0][1])-Math.hypot(a[1][0]-a[0][0],a[1][1]-a[0][1]))[0];let pos=curve45?p.getPointAtLength(p.getTotalLength()/2):{x:(seg[0][0]+seg[1][0])/2,y:(seg[0][1]+seg[1][1])/2};let tag=svg594('g',{class:'tag47',cursor:'pointer'}),label=svg594('text',{x:pos.x,y:pos.y+4,fill:'#101512','font-size':12,'font-weight':600,'text-anchor':'middle'},txt);tag.append(label);svg.append(tag);let w=label.getComputedTextLength()+14;
  for(let f of [.5,.36,.64,.22,.78]){
@@ -2552,10 +2598,19 @@ function drawLines(){svg.replaceChildren();
   function lineChoice49(initial='',allowNew=true){let sel=el('select','field'),pending=null;function fill(id){sel.replaceChildren();kitOption5933(sel,'','Bez linky');for(let l of lines)kitOption5933(sel,l.id,l.name);if(pending)kitOption5933(sel,pending.id,pending.name+' (nová)');if(allowNew)kitOption5933(sel,'@new','+ Nová linka');sel.value=id||''}fill(initial);let last=sel.value;function selected(){return lines.find(l=>l.id===sel.value)||(pending?.id===sel.value?pending:null)}sel.onchange=()=>{if(sel.value==='@new'){let v=prompt('Názov novej linky');if(!v?.trim()){fill(last);return}let colors=paletteNow().filter(c=>c.toLowerCase()!==neutral243),color=colors.find(c=>!lines.some(l=>l.color===c))||colors[lines.length%colors.length]||'#38bdf8';pending={id:uid(),name:v.trim(),color,memberId:'',lastNode:''};fill(pending.id)}last=sel.value;sel.dispatchEvent(new Event('linechange49'))};return {sel,selected,commit:()=>{let l=selected();if(l===pending&&pending&&!lines.some(x=>x.id===pending.id))lines.push(pending);return l}}}
   function assignEdge49(e,l){e.autoSignal412=false;delete e.mixed412;if(l){if(!edges.some(x=>x.lineId242===l.id))l.startNode49=e.a;e.lineId242=l.id;e.signal=l.name;e.color=l.color;l.lastNode=e.b}else{e.lineId242='';e.signal='';delete e.color}}
   function bulkLine49(ids=[]){if(!edges.length)return;let p=el('dialog','member-dialog member-section-dialog graph5972picker io59723dialog bulk49'),h=el('div','line between'),lc=lineChoice49(activeLine),list=el('div','bulk49list'),checks=[];h.append(el('h2','','Priradiť linku spojeniam'),btn('Zavrieť',()=>p.close()));p.append(h,label('Signálová linka',lc.sel),el('p','small muted','Zmení sa len označenie a farba. Zariadenia, káble a porty zostanú.'));let actions=el('div','graph5972toolbar');actions.append(btn('Vybrať všetky',()=>checks.forEach(x=>x.i.checked=true)),btn('Zrušiť výber',()=>checks.forEach(x=>x.i.checked=false)),btn('Iba bez linky',()=>checks.forEach(x=>x.i.checked=!x.e.lineId242)));p.append(actions,list);for(let e of edges){let a=nodes.find(x=>x.id===e.a),b=nodes.find(x=>x.id===e.b),i=el('input');i.type='checkbox';i.checked=ids.includes(e.id);let row=el('label','bulk49row'),text=el('span');text.append(el('strong','',title(a)+' → '+title(b)),el('small','muted',[e.signal||'Bez linky',e.output,e.input].filter(Boolean).join(' · ')));row.style.borderLeftColor=signal243(e).color;row.append(i,text);list.append(row);checks.push({e,i})}p.append(btn('Priradiť vybraným spojeniam',()=>{let selected=checks.filter(x=>x.i.checked);if(!selected.length){alert('Vyber aspoň jedno spojenie.');return}snapshot();let l=lc.commit();for(let x of selected)assignEdge49(x.e,l);activeLine=l?.id||'';feedback='✓ Linka upravená na '+selected.length+' spojeniach';p.close();draw()},'primary'));p.onclose=()=>p.remove();document.body.append(p);p.showModal()}
-  function editCable244(id){let e=edges.find(x=>x.id===id);if(!e)return;let a=nodes.find(x=>x.id===e.a),b=nodes.find(x=>x.id===e.b);if(!a||!b)return;let p=el('dialog','member-dialog member-section-dialog graph5972picker io59723dialog'),out=el('select','field'),inp=el('select','field');function choices(sel,n,dir,key){let side=dir==='outputs'?'a':'b';for(let v of [...new Set(['',e[key]||'',...(portDef(n)[dir]||[])])]){let busy=v&&edges.some(x=>x!==e&&x[side]===n.id&&x[key]===v);kitOption5933(sel,v,(v?port426(n,dir,v):'Neurčený')+(busy?' · obsadený':''));if(busy)sel.lastElementChild.disabled=true}sel.value=e[key]||''}choices(out,a,'outputs','output');choices(inp,b,'inputs','input');let titleRow=el('div','line between');titleRow.append(el('h2','','Upraviť spojenie'),btn('Zavrieť',()=>p.close()));let sig=signal243(e),lc=lineChoice49(e.lineId242||''),sn=el('input','field'),col=el('input'),cable=el('input','field'),memo=el('textarea','field');sn.value=e.signal||'';col.type='color';col.value=sig.color;cable.value=e.cable||'';memo.value=e.note||'';let medium=el('select','field'),by=provider426(e.supplier426??(a.foh426||b.foh426?'foh':''));for(let [k,t] of Object.entries(media426))kitOption5933(medium,k,t);medium.value=e.medium426||'cable';function lineUI(change=false){let l=lc.selected();sn.readOnly=!!l;col.disabled=!!l;if(l){sn.value=l.name;col.value=l.color}else if(change){sn.value='';col.value=neutral243}}lineUI();lc.sel.addEventListener('linechange49',()=>lineUI(true));p.append(titleRow,el('strong','',title(a)+' → '+title(b)),label('Signálová linka',lc.sel),label('Názov signálu (ak je bez linky)',sn),label('Farba spojenia',col));let stop427=blocked425(e);
+  function editCable244(id,warning=''){let e=edges.find(x=>x.id===id);if(!e)return;let a=nodes.find(x=>x.id===e.a),b=nodes.find(x=>x.id===e.b);if(!a||!b)return;let p=el('dialog','member-dialog member-section-dialog graph5972picker io59723dialog'),out=el('select','field'),inp=el('select','field');function choices(sel,n,dir,key){let side=dir==='outputs'?'a':'b';for(let v of [...new Set(['',e[key]||'',...(portDef(n)[dir]||[])])]){let busy=v&&edges.some(x=>x!==e&&x[side]===n.id&&x[key]===v);kitOption5933(sel,v,(v?port426(n,dir,v):'Neurčený')+(busy?' · obsadený':''));if(busy)sel.lastElementChild.disabled=true}sel.value=e[key]||''}choices(out,a,'outputs','output');choices(inp,b,'inputs','input');let titleRow=el('div','line between');titleRow.append(el('h2','','Upraviť spojenie'),btn('Zavrieť',()=>p.close()));let sig=signal243(e),lc=lineChoice49(e.lineId242||''),sn=el('input','field'),col=el('input'),cable=el('input','field'),memo=el('textarea','field');sn.value=e.signal||'';col.type='color';col.value=sig.color;cable.value=e.cable||'';memo.value=e.note||'';let medium=el('select','field'),by=provider426(e.supplier426??(a.foh426||b.foh426?'foh':''));for(let [k,t] of Object.entries(media426))kitOption5933(medium,k,t);medium.value=e.medium426||'cable';function lineUI(change=false){let l=lc.selected();sn.readOnly=!!l;col.disabled=!!l;if(l){sn.value=l.name;col.value=l.color}else if(change){sn.value='';col.value=neutral243}}lineUI();lc.sel.addEventListener('linechange49',()=>lineUI(true));p.classList.add('panel439');p.append(titleRow);
+ if(warning)p.append(el('p','row439 warn439',warning));
+ let extras=el('details','row439'),pair=el('div','pair439'),plug=plugs439(e,a,b,out,inp);
+ pair.append(label('Z · '+title(a),out),label('Do · '+title(b),inp));
+ extras.append(el('summary','','Signál, farba a poznámka'),label('Signálová linka',lc.sel),label('Názov signálu',sn),label('Farba',col),label('Zabezpečuje',by),label('Poznámka',memo));
+ out.onchange=inp.onchange=()=>{plug.refresh();cable.value=''};
+ let cableLabel=label('Typ kábla',cable);extras.append(cableLabel);
+ medium.onchange=()=>{pair.hidden=virtual426({medium426:medium.value});plug.grid.hidden=cableLabel.hidden=medium.value!=='cable'};medium.onchange();
+ p.append(pair,label('Prenos',medium),plug.grid,extras);
+ let stop427=blocked425(e);
    if(stop427?.board427)p.append(btn('Skontrolovať vnútorné zapojenie',()=>{p.close();openBoard427(stop427)}));
    if(stop427&&effect425(stop427))p.append(el('p','small','⚠ '+title(stop427)+' · k výstupu nevedie signál. Over priradenie vstupu v matici.'),btn('Upraviť smerovanie',()=>{p.close();editDevice49(stop427,'routing')}));
-   let det=el('details','io59723section');det.open=mode==='detail';det.append(el('summary','','Porty a kábel'),el('p','small muted',e.portStatus410==='auto'?'Porty navrhla aplikácia. Skontroluj ich podľa zariadenia.':e.portStatus410==='manual'?'Porty boli ručne potvrdené.':'Porty nie sú potvrdené.'),label('Odkiaľ – '+title(a),out),label('Kam – '+title(b),inp),label('Typ kábla',cable));medium.onchange=()=>{det.hidden=virtual426({medium426:medium.value});det.style.display=det.hidden?'none':'';det.open=!det.hidden&&(mode==='detail'||medium.value==='wireless');cable.parentElement.style.display=medium.value==='cable'?'':'none'};medium.onchange();p.append(label('Spôsob prenosu',medium),label('Zabezpečuje',by),det,label('Poznámka',memo),btn('Automatický signál podľa zapojenia',()=>{snapshot();e.autoSignal412=true;lastCompleted=null;p.close();draw()},'secondary'),btn('Potvrdiť zmenu spojenia',()=>{let wired=!virtual426({medium426:medium.value}),o=wired?out.value:'',i=wired?inp.value:'';if(edges.some(x=>x!==e&&((o&&x.a===e.a&&x.output===o)||(i&&x.b===e.b&&x.input===i)))){alert('Port už má kábel.');return}let t=connector(a,'outputs',o),u=connector(b,'inputs',i),c=inferCable(t,u);if(medium.value==='cable'&&(o!==e.output||i!==e.input)&&t&&u&&t!==u&&!c&&!confirm('Rozdielne typy konektorov. Pokračovať?'))return;snapshot();let l=lc.commit();let sameSignal=e.autoSignal412&&(l?.id||'')===(e.lineId242||'')&&sn.value.trim()===(e.signal||'')&&col.value.toLowerCase()===sig.color.toLowerCase();if(!sameSignal){assignEdge49(e,l);if(!l){e.signal=sn.value.trim();e.color=col.value}}e.output=o;e.input=i;e.portStatus410=o&&i?'manual':'missing';e.cable=medium.value==='cable'?cable.value.trim()||c:'';e.note=memo.value;e.medium426=medium.value;e.supplier426=by.value;if(!wired){e.cable='';e.portStatus410='manual';delete e.detached414;delete e.input424;delete e.output424}if(!wired||o&&i)delete e.logical48;else e.logical48=true;lastCompleted=null;feedback='✓ Spojenie upravené';p.close();draw()},'primary'),btn('Odstrániť iba toto spojenie',()=>{if(!confirm('Odstrániť toto spojenie?'))return;snapshot();edges=edges.filter(x=>x.id!==id);lastCompleted=null;p.close();draw()},'danger'));p.onclose=()=>p.remove();document.body.append(p);p.showModal()}
+   extras.append(btn('Automatický signál podľa zapojenia',()=>{snapshot();e.autoSignal412=true;lastCompleted=null;p.close();draw()},'secondary'));p.append(btn('Potvrdiť zmenu spojenia',()=>{let wired=!virtual426({medium426:medium.value}),o=wired?out.value:'',i=wired?inp.value:'';if(edges.some(x=>x!==e&&((o&&x.a===e.a&&x.output===o)||(i&&x.b===e.b&&x.input===i)))){alert('Port už má kábel.');return}let t=connector(a,'outputs',o),u=connector(b,'inputs',i),c=inferCable(t,u);if(medium.value==='cable'&&(o!==e.output||i!==e.input)&&t&&u&&t!==u&&!c&&!confirm('Rozdielne typy konektorov. Pokračovať?'))return;snapshot();let l=lc.commit();let sameSignal=e.autoSignal412&&(l?.id||'')===(e.lineId242||'')&&sn.value.trim()===(e.signal||'')&&col.value.toLowerCase()===sig.color.toLowerCase();if(!sameSignal){assignEdge49(e,l);if(!l){e.signal=sn.value.trim();e.color=col.value}}e.output=o;e.input=i;e.portStatus410=o&&i?'manual':'missing';e.cable=medium.value==='cable'?cable.value.trim()||c:'';if(medium.value==='cable')plug.save();else{delete e.left439;delete e.right439}e.note=memo.value;e.medium426=medium.value;e.supplier426=by.value;if(!wired){e.cable='';e.portStatus410='manual';delete e.detached414;delete e.input424;delete e.output424}if(!wired||o&&i)delete e.logical48;else e.logical48=true;lastCompleted=null;feedback='✓ Spojenie upravené';p.close();draw()},'primary'),btn('Odstrániť iba toto spojenie',()=>{if(!confirm('Odstrániť toto spojenie?'))return;snapshot();edges=edges.filter(x=>x.id!==id);lastCompleted=null;p.close();draw()},'danger'));p.onclose=()=>p.remove();document.body.append(p);p.showModal()}
   // Port profiles are shared by inventory ID, while occupancy belongs to a route.
 
   function digital430(n){return !n.board427&&/multi.?efekt|model[el]?er|quad cortex|neural dsp|digitálny efekt/i.test([type410(n),registry.find(g=>g.id===n.gearId)?.type].join(' '))}
@@ -2896,8 +2951,7 @@ function endpoint434(node,dir,v){
 }
 function transfer434(e,a,b){
  if(e.medium426&&e.medium426!=='cable')return media426[e.medium426]||e.medium426;
- let clean=t=>!t||/combo|neurčen|neznám/i.test(t)?'':t,
- l=clean(connector(a,'outputs',e.output)),r=clean(connector(b,'inputs',e.input));
+ let [l,r]=ends439(e,a,b);
  return 'Kábel · '+(l&&r?l+' → '+r:e.cable&&e.cable!==l&&e.cable!==r?e.cable:l||r?(l||'neurčené')+' → '+(r||'neurčené'):'neurčený typ')
 }
 
